@@ -1,0 +1,10 @@
+{
+    "name": "ZezinhoBot",
+    "version": "1.0",
+    "authros": ["João"],
+    "description": "Primeiro robo autoral desenvolvido em python",
+    "homepage": "",
+    "countryCodes": ["br"],
+    "platform": "python",
+    "progamminglang": "python 3.12"
+}
